@@ -1,0 +1,4 @@
+source_file,target_table
+customers.csv,TARGET_DB.PUBLIC.CUSTOMERS
+orders.csv,TARGET_DB.PUBLIC.ORDERS
+products.parquet,TARGET_DB.PUBLIC.PRODUCTS

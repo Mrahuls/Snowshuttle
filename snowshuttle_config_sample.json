@@ -1,0 +1,30 @@
+{
+  "snowflake_target_config": {
+    "user": "YOUR_SNOWFLAKE_USER",
+    "password": "YOUR_PASSWORD",
+    "account": "YOUR_ACCOUNT_ID",
+    "warehouse": "COMPUTE_WH",
+    "database": "TARGET_DB",
+    "schema": "PUBLIC",
+    "role": "ACCOUNTADMIN"
+  },
+  "target_schemas": [
+    "PUBLIC"
+  ],
+  "aws_config": {
+    "aws_access_key_id": "YOUR_AWS_ACCESS_KEY",
+    "aws_secret_access_key": "YOUR_AWS_SECRET_KEY",
+    "region_name": "us-east-1"
+  },
+  "s3_sources": [
+    {
+      "bucket": "your-s3-bucket-name",
+      "prefix": "path/to/files/",
+      "file_format": "csv"
+    }
+  ],
+  "multithreading": {
+    "enabled": true,
+    "write_threads": 4
+  }
+}
